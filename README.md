@@ -3,7 +3,7 @@
   <img src="banner-light.svg" alt="CosmeticAura" width="100%">
 </picture>
 
-I build Mac apps and tools for AI coding agents. Almost everything here started as something I wanted on my own machine, so it gets used every day before it gets published.
+I build Mac apps and Minecraft server mods. Almost everything here started as something I wanted on my own machine, so it gets used every day before it gets published.
 
 <img src="rule.svg" width="100%" alt="">
 
@@ -17,15 +17,14 @@ One app that replaces the parts of macOS I kept fighting with. Configurable dock
 
 **[Repository](https://github.com/CosmeticAura/cosmetics)**
 
-### contextoptimize
+### HonorSMP
 
-[![Python](https://img.shields.io/badge/Python-C2601C?style=flat-square&logo=python&logoColor=white)](https://github.com/CosmeticAura/contextoptimize)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code%20skill-C2601C?style=flat-square)](https://github.com/CosmeticAura/contextoptimize)
-[![MIT](https://img.shields.io/badge/MIT-5A5A5E?style=flat-square)](https://github.com/CosmeticAura/contextoptimize/blob/main/LICENSE)
+[![Java](https://img.shields.io/badge/Java-8A4512?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/CosmeticAura/HonorSMP)
+[![Fabric](https://img.shields.io/badge/Fabric%201.21.11-C2601C?style=flat-square)](https://github.com/CosmeticAura/HonorSMP)
 
-A skill that shows you what is filling your context window before you have typed anything, then frees it. It measures memory files, skill and agent descriptions, plugins, hooks and MCP servers, gives you the five biggest costs with the tokens each fix saves, and applies only what you approve. Nothing is deleted, it moves to a dated archive.
+A server side Minecraft mod where every player has an honor score. Honorable players build civilizations and get perks, dishonored ones get stealth, bounties and a combat edge. Players join with a normal client, and unclear kills go to a human judge.
 
-**[Repository](https://github.com/CosmeticAura/contextoptimize)**
+**[Repository](https://github.com/CosmeticAura/HonorSMP)**
 
 <img src="rule.svg" width="100%" alt="">
 

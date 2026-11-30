@@ -26,6 +26,29 @@ A server side Minecraft mod where every player has an honor score. Honorable pla
 
 **[Repository](https://github.com/CosmeticAura/HonorSMP)**
 
+### Typing Assistant
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-C2601C?style=flat-square&logo=typescript&logoColor=white)](https://github.com/CosmeticAura/typing-assistant)
+[![Chrome](https://img.shields.io/badge/Chrome%20%26%20Firefox-FFB357?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/CosmeticAura/typing-assistant)
+
+A browser extension that types your text at a human pace in Google Docs, Word Online and any text box, with natural speed changes, small typos it fixes and short breaks. Bold, italic and underline carry over.
+
+**[Repository](https://github.com/CosmeticAura/typing-assistant)**
+
+<img src="rule.svg" width="100%" alt="">
+
+### Study sites
+
+Study loops I build for my own classes: read, break, flashcards, brain dump, then mark what you missed. Progress saves in your browser.
+
+| Subject | What's in it | Open |
+| --- | --- | --- |
+| Chemistry | Every unit plus a cumulative review | [Site](https://cosmeticaura.github.io/chemistry-class/) · [Repo](https://github.com/CosmeticAura/chemistry-class) |
+| Algebra 2 | Unit 2 polynomials, Sections A to D | [Site](https://cosmeticaura.github.io/algebra-2/) · [Repo](https://github.com/CosmeticAura/algebra-2) |
+| English | Interpreter of Maladies stories and a mock test | [Site](https://cosmeticaura.github.io/english/) · [Repo](https://github.com/CosmeticAura/english) |
+| Government | Essay plans, key terms, timed essay practice | [Site](https://cosmeticaura.github.io/government/) · [Repo](https://github.com/CosmeticAura/government) |
+| Quick study | One-page sheets like the Arctic simulation | [Site](https://cosmeticaura.github.io/quick-study/) · [Repo](https://github.com/CosmeticAura/quick-study) |
+
 <img src="rule.svg" width="100%" alt="">
 
 ### Built with
@@ -34,4 +57,6 @@ A server side Minecraft mod where every player has an honor score. Honorable pla
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-FFB357?style=for-the-badge&logo=swift&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-C2601C?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-8A4512?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-C2601C?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-FF8A3C?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-5A5A5E?style=for-the-badge&logo=git&logoColor=white)

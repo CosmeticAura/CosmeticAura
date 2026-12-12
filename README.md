@@ -3,7 +3,7 @@
   <img src="banner-light.svg" alt="CosmeticAura" width="100%">
 </picture>
 
-I build Mac apps and Minecraft server mods. Almost everything here started as something I wanted on my own machine, so it gets used every day before it gets published.
+I build Mac apps, tools for AI coding agents and Minecraft server mods. Almost everything here started as something I wanted on my own machine, so it gets used every day before it gets published.
 
 <img src="rule.svg" width="100%" alt="">
 
@@ -25,6 +25,15 @@ One app that replaces the parts of macOS I kept fighting with. Configurable dock
 A server side Minecraft mod where every player has an honor score. Honorable players build civilizations and get perks, dishonored ones get stealth, bounties and a combat edge. Players join with a normal client, and unclear kills go to a human judge.
 
 **[Repository](https://github.com/CosmeticAura/HonorSMP)**
+
+### /delusional
+
+[![Claude Code](https://img.shields.io/badge/Claude%20Code%20skill-C2601C?style=flat-square)](https://github.com/CosmeticAura/delusional)
+[![MIT](https://img.shields.io/badge/MIT-8A4512?style=flat-square)](https://github.com/CosmeticAura/delusional)
+
+A skill for Claude Code. Give it a goal that sounds impossible and it pitches three versions, pushes in measured rounds, and stops only when the goal is hit or the limit is proven with evidence.
+
+**[Repository](https://github.com/CosmeticAura/delusional)**
 
 ### Typing Assistant
 
